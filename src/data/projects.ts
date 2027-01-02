@@ -2,130 +2,123 @@ import type { Project } from "@/types/portfolio";
 
 export const PROJECTS: Project[] = [
   {
-    slug: "cortex-ai",
+    slug: "nova-ai",
     index: "01",
-    name: "CortexAI",
-    tagline: "One intelligent workspace. Multiple specialized AI agents.",
-    subtitle: "Multi-Agent AI Assistant & Microservices Workspace",
+    name: "NOVA AI",
+    tagline: "One workspace. Infinite possibilities.",
+    subtitle: "All-in-One Multi-Agent AI Workspace (Zero-Cost Stack)",
     shortDescription:
-      "A multi-agent AI workspace with an LLM router that dynamically dispatches requests to specialized agents across chat, live web search, coding, PDF/RAG workflows, slide generation, image generation, and vision analysis — streamed token-by-token over SSE.",
+      "An all-in-one AI workspace deployed at ₹0 infrastructure cost — unifying chat, web research, RAG-based document Q&A, image generation, exportable PDF/DOCX/PPTX files, Google OAuth, Razorpay credit billing, and 60+ ready-to-use AI tools across writing, coding, marketing, and productivity.",
     tier: "flagship",
     categories: ["Agentic AI", "AI SaaS", "RAG"],
     tech: [
+      "Next.js",
       "React.js",
-      "Redux Toolkit",
+      "TypeScript",
       "Tailwind CSS",
-      "Node.js",
-      "Express.js",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
       "LangGraph",
-      "Qdrant",
-      "MongoDB",
-      "Redis",
       "Docker",
       "AWS",
     ],
-    year: "2026",
-    githubUrl: "https://github.com/RohitMaurya139/cortexAI",
-    liveUrl: "https://d131jmpwxmep1j.cloudfront.net/",
+    year: "2027",
+    githubUrl: "https://github.com/RohitMaurya139/nov-ai",
+    liveUrl: "https://nov-ai-sigma.vercel.app/",
     liveStatus: "live",
-    screenshot: "/images/projects/cortex-ai.png",
+    screenshot: "/images/projects/nova-ai.png",
     accentHue: "violet",
-    metricsNote: "5 microservices · 8 agent modules · 4 LLM providers",
+    metricsNote: "60+ AI tools · pgvector RAG · ₹0 infrastructure stack",
     caseStudy: {
       overview:
-        "CortexAI unifies everyday AI workflows into a single workspace where a LangGraph router inspects each prompt and delegates execution to specialized agents rather than forcing one generic prompt to handle code, PDFs, slides, web search, and images.",
+        "NOVA AI brings everyday AI workflows into one unified workspace so users no longer have to jump between separate chat apps, web-search tools, PDF readers, image generators, and prompt templates — engineered and deployed end to end on a strict ₹0 infrastructure budget.",
       problemStatement:
-        "Single-prompt chat interfaces struggle when users mix document retrieval, live search, slide generation, and image analysis in one conversation. Putting every tool and instruction into a single monolith prompt raises latency, degrades accuracy, and complicates billing and rate limits.",
+        "Users juggle separate tools for chat, web research, document Q&A, image creation, and document export, while builders running multi-capability AI workspaces face rising hosting and API costs.",
       solution:
-        "Architected a 5-service Node.js microservices backend behind an API Gateway. The agent service runs a LangGraph routing graph across 8 specialized agent modules (chat, coding, search, PDF, PDF RAG, PPT, image analyzer, and vision), streaming results back over Server-Sent Events with Qdrant vector retrieval, Redis memory/rate limiting, and Razorpay credit billing.",
+        "Built a Next.js 15 (React 19, TypeScript, Tailwind CSS) frontend on Vercel paired with a FastAPI (Python) backend, PostgreSQL with pgvector, LangGraph multi-agent workflows, and a separate background worker — all Dockerized on AWS EC2 behind Nginx with HTTPS, AWS S3 file storage, and automatic free-tier model rotation across Gemini, Groq, and NVIDIA.",
       mainChallenge:
-        "Coordinating SSE streaming across an API Gateway proxy and isolated microservices while enforcing per-user auth, Redis rate limits, and multi-provider LLM fallback without buffering streams.",
+        "Keeping a multi-agent workspace with document Q&A, web research, image generation, and file exports reliable and responsive while operating strictly within free-tier infrastructure and AI API limits.",
       features: [
-        "Dynamic LangGraph LLM router selecting across 8 specialized agent modules: chat, coding, web search (Tavily), PDF generation, PDF RAG, PPTX generation, image analysis, and vision",
-        "5-service Node.js microservices architecture: API Gateway, Auth, Chat, Agent, and Billing",
-        "Real-time Server-Sent Events (SSE) token streaming through the gateway proxy",
-        "Qdrant vector database RAG pipeline using Gemini embeddings and recursive text splitting",
-        "Multi-provider LLM integration across Gemini, Groq, OpenRouter, and Google GenAI",
-        "Document & slide generation via pdfkit and pptxgenjs, stored with AWS S3 presigned URLs",
-        "Firebase authentication, Redis-backed rate limiting/memory, and Razorpay credit billing",
-        "Dockerized deployment on AWS EC2 with S3 static SPA hosting behind CloudFront",
+        "Unified chat, live web research, RAG-based document Q&A, and AI image generation in one workspace",
+        "60+ specialized AI tools spanning writing, coding, marketing, and productivity",
+        "Exportable PDF, DOCX, and PPTX document generation with AWS S3 storage",
+        "Google OAuth authentication, credit-based wallet management, and Razorpay payment integration",
+        "LangGraph multi-agent orchestration paired with a separate background worker",
+        "PostgreSQL with pgvector for document storage and retrieval-augmented Q&A",
+        "Automatic free-tier model rotation across Gemini, Groq, and NVIDIA",
+        "Dockerized FastAPI backend running on AWS EC2 behind Nginx with HTTPS",
+        "Next.js 15, React 19, TypeScript, and Tailwind CSS frontend deployed on Vercel",
       ],
       technicalChallenges: [
         {
-          title: "Unbuffered SSE Proxying",
+          title: "Zero-Budget Multi-LLM Reliability",
           detail:
-            "Standard HTTP proxies often buffer chunked responses. The gateway's custom proxy middleware strips auth-spoofing headers, injects verified user identity, and streams SSE frames end-to-end without buffering.",
+            "Designed automatic rotation across free-tier models from Gemini, Groq, and NVIDIA so individual provider limits or errors do not take the workspace down.",
         },
         {
-          title: "Agent Isolation & Shared State",
+          title: "Async Background Processing",
           detail:
-            "Keeping chat history, uploaded PDF context, and generated binary artifacts (PDF/PPTX/images) decoupled across 5 services required clean state boundaries and S3 presigned URL handoffs.",
+            "Separated heavy workflows and file processing into a dedicated background worker running alongside the FastAPI server inside Docker on AWS EC2.",
         },
         {
-          title: "Cost & Provider Resilience",
+          title: "Unified Document & Export Workflows",
           detail:
-            "Running multiple agent modes against free/paid tiers requires balancing latency, quota, and reliability across Gemini, Groq, and OpenRouter.",
+            "Combined pgvector-backed document Q&A with exportable PDF, Word, and PowerPoint generation persisted to AWS S3.",
         },
       ],
       engineeringDecisions: [
         {
-          decision: "Single CloudFront distribution fronting S3 + EC2",
+          decision: "Vercel frontend + Dockerized FastAPI EC2 backend behind Nginx",
           rationale:
-            "Routing /* to S3 and /api/* to EC2 behind one CloudFront origin gives HTTPS, clean same-origin cookies, and AWS Free Tier cost control.",
+            "Serves the Next.js 15 UI cleanly on Vercel while running the Python API, PostgreSQL (pgvector), and background worker in Docker on EC2 with HTTPS.",
         },
         {
-          decision: "Microservices behind a single trusted API Gateway",
+          decision: "PostgreSQL with pgvector over a separate vector database",
           rationale:
-            "Gateway terminates authentication and rate limiting on a single published port (:8000), keeping auth, chat, agent, and billing services on a private Docker network.",
+            "Consolidates relational workspace data and vector embeddings in one datastore, simplifying operations and keeping infrastructure cost at ₹0.",
         },
         {
-          decision: "Monaco Editor + React Markdown in frontend",
+          decision: "Automatic free-tier rotation (Gemini, Groq, NVIDIA)",
           rationale:
-            "Gives coding and technical responses IDE-quality viewing alongside rich markdown/GFM rendering.",
+            "Distributes inference across multiple free-tier providers to stay reliable without paid hosting or API spend.",
         },
       ],
       lessonsLearned: [
-        "Dedicated routing graphs dramatically outperform monolithic system prompts once a product passes 3–4 distinct capabilities.",
-        "Always write explicit streaming proxy tests in the API Gateway layer — buffering bugs rarely appear in direct service tests.",
-        "Documenting free-tier deployment runbooks (DEPLOY.md) keeps multi-service infrastructure reproducible.",
+        "Thoughtful architecture and multi-provider rotation make it possible to ship a full multi-agent AI workspace on a strict ₹0 infrastructure budget.",
+        "Combining unified chat with 60 focused tools reduces friction between open-ended prompting and repeatable everyday tasks.",
       ],
       architectureLayers: [
         {
-          title: "Edge & Client",
+          title: "Frontend (Vercel)",
           nodes: [
-            { label: "React + Vite SPA", sublabel: "Redux Toolkit · Monaco · SSE", group: "client" },
-            { label: "AWS CloudFront", sublabel: "/* → S3 · /api/* → EC2", group: "infra" },
+            { label: "Next.js 15 + React 19", sublabel: "TypeScript · Tailwind CSS", group: "client" },
           ],
         },
         {
-          title: "Gateway Layer (Port 8000)",
+          title: "Edge & API (AWS EC2)",
           nodes: [
-            { label: "API Gateway", sublabel: "Auth verification · Header stripping · SSE Proxy", group: "gateway" },
+            { label: "Nginx (HTTPS)", sublabel: "Reverse proxy · TLS termination", group: "gateway" },
+            { label: "FastAPI Server", sublabel: "Python · REST APIs · LangGraph", group: "service" },
+            { label: "Background Worker", sublabel: "Separate async worker container", group: "service" },
           ],
         },
         {
-          title: "Private Microservices Network",
+          title: "AI Model Rotation (₹0 Free Tier)",
           nodes: [
-            { label: "Auth Service", sublabel: "Firebase Admin · Redis", group: "service" },
-            { label: "Chat Service", sublabel: "Threads & Messages", group: "service" },
-            { label: "Agent Service", sublabel: "LangGraph · 8 agent files", group: "ai" },
-            { label: "Billing Service", sublabel: "Razorpay Credit Ledger", group: "service" },
+            { label: "Gemini · Groq · NVIDIA", sublabel: "Automatic free-tier model rotation", group: "ai" },
           ],
         },
         {
-          title: "AI & Data Infrastructure",
+          title: "Data & Storage",
           nodes: [
-            { label: "LLM Providers", sublabel: "Gemini · Groq · OpenRouter", group: "ai" },
-            { label: "Qdrant + Tavily", sublabel: "PDF RAG · Live Web Search", group: "ai" },
-            { label: "MongoDB & Redis", sublabel: "Persistence · Rate Limits", group: "data" },
-            { label: "AWS S3", sublabel: "PDF / PPTX / Media", group: "infra" },
+            { label: "PostgreSQL + pgvector", sublabel: "Relational data · Vector Q&A", group: "data" },
+            { label: "AWS S3", sublabel: "Uploads · PDF / Word / PPT exports", group: "infra" },
           ],
         },
       ],
       architectureNote:
-        "Verified directly from backend/docker-compose.yml, DEPLOY.md, and backend/services/*.",
-      auditNote:
-        "Repository contains 8 agent files in backend/services/agent/agents/ (chat, coding, imageAnalyzer, pdf, pdfRag, ppt, search, vision). Live page title reads 'Seven experts answer' referring to the primary user-facing modes.",
+        "Architecture and feature details sourced from Rohit Maurya's project specification and updated resume (assets/resume.pdf).",
     },
   },
   {
@@ -247,14 +240,243 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    slug: "prepmate",
+    slug: "cortex-ai",
     index: "03",
+    name: "CortexAI",
+    tagline: "One intelligent workspace. Multiple specialized AI agents.",
+    subtitle: "Multi-Agent AI Assistant & Microservices Workspace",
+    shortDescription:
+      "A multi-agent AI workspace with an LLM router that dynamically dispatches requests to specialized agents across chat, live web search, coding, PDF/RAG workflows, slide generation, image generation, and vision analysis — streamed token-by-token over SSE.",
+    tier: "featured",
+    categories: ["Agentic AI", "AI SaaS", "RAG"],
+    tech: [
+      "React.js",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "LangGraph",
+      "Qdrant",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "AWS",
+    ],
+    year: "2026",
+    githubUrl: "https://github.com/RohitMaurya139/cortexAI",
+    liveUrl: "https://d131jmpwxmep1j.cloudfront.net/",
+    liveStatus: "live",
+    screenshot: "/images/projects/cortex-ai.png",
+    accentHue: "violet",
+    metricsNote: "5 microservices · 8 agent modules · 4 LLM providers",
+    caseStudy: {
+      overview:
+        "CortexAI unifies everyday AI workflows into a single workspace where a LangGraph router inspects each prompt and delegates execution to specialized agents rather than forcing one generic prompt to handle code, PDFs, slides, web search, and images.",
+      problemStatement:
+        "Single-prompt chat interfaces struggle when users mix document retrieval, live search, slide generation, and image analysis in one conversation. Putting every tool and instruction into a single monolith prompt raises latency, degrades accuracy, and complicates billing and rate limits.",
+      solution:
+        "Architected a 5-service Node.js microservices backend behind an API Gateway. The agent service runs a LangGraph routing graph across 8 specialized agent modules (chat, coding, search, PDF, PDF RAG, PPT, image analyzer, and vision), streaming results back over Server-Sent Events with Qdrant vector retrieval, Redis memory/rate limiting, and Razorpay credit billing.",
+      mainChallenge:
+        "Coordinating SSE streaming across an API Gateway proxy and isolated microservices while enforcing per-user auth, Redis rate limits, and multi-provider LLM fallback without buffering streams.",
+      features: [
+        "Dynamic LangGraph LLM router selecting across 8 specialized agent modules: chat, coding, web search (Tavily), PDF generation, PDF RAG, PPTX generation, image analysis, and vision",
+        "5-service Node.js microservices architecture: API Gateway, Auth, Chat, Agent, and Billing",
+        "Real-time Server-Sent Events (SSE) token streaming through the gateway proxy",
+        "Qdrant vector database RAG pipeline using Gemini embeddings and recursive text splitting",
+        "Multi-provider LLM integration across Gemini, Groq, OpenRouter, and Google GenAI",
+        "Document & slide generation via pdfkit and pptxgenjs, stored with AWS S3 presigned URLs",
+        "Firebase authentication, Redis-backed rate limiting/memory, and Razorpay credit billing",
+        "Dockerized deployment on AWS EC2 with S3 static SPA hosting behind CloudFront",
+      ],
+      technicalChallenges: [
+        {
+          title: "Unbuffered SSE Proxying",
+          detail:
+            "Standard HTTP proxies often buffer chunked responses. The gateway's custom proxy middleware strips auth-spoofing headers, injects verified user identity, and streams SSE frames end-to-end without buffering.",
+        },
+        {
+          title: "Agent Isolation & Shared State",
+          detail:
+            "Keeping chat history, uploaded PDF context, and generated binary artifacts (PDF/PPTX/images) decoupled across 5 services required clean state boundaries and S3 presigned URL handoffs.",
+        },
+        {
+          title: "Cost & Provider Resilience",
+          detail:
+            "Running multiple agent modes against free/paid tiers requires balancing latency, quota, and reliability across Gemini, Groq, and OpenRouter.",
+        },
+      ],
+      engineeringDecisions: [
+        {
+          decision: "Single CloudFront distribution fronting S3 + EC2",
+          rationale:
+            "Routing /* to S3 and /api/* to EC2 behind one CloudFront origin gives HTTPS, clean same-origin cookies, and AWS Free Tier cost control.",
+        },
+        {
+          decision: "Microservices behind a single trusted API Gateway",
+          rationale:
+            "Gateway terminates authentication and rate limiting on a single published port (:8000), keeping auth, chat, agent, and billing services on a private Docker network.",
+        },
+        {
+          decision: "Monaco Editor + React Markdown in frontend",
+          rationale:
+            "Gives coding and technical responses IDE-quality viewing alongside rich markdown/GFM rendering.",
+        },
+      ],
+      lessonsLearned: [
+        "Dedicated routing graphs dramatically outperform monolithic system prompts once a product passes 3–4 distinct capabilities.",
+        "Always write explicit streaming proxy tests in the API Gateway layer — buffering bugs rarely appear in direct service tests.",
+        "Documenting free-tier deployment runbooks (DEPLOY.md) keeps multi-service infrastructure reproducible.",
+      ],
+      architectureLayers: [
+        {
+          title: "Edge & Client",
+          nodes: [
+            { label: "React + Vite SPA", sublabel: "Redux Toolkit · Monaco · SSE", group: "client" },
+            { label: "AWS CloudFront", sublabel: "/* → S3 · /api/* → EC2", group: "infra" },
+          ],
+        },
+        {
+          title: "Gateway Layer (Port 8000)",
+          nodes: [
+            { label: "API Gateway", sublabel: "Auth verification · Header stripping · SSE Proxy", group: "gateway" },
+          ],
+        },
+        {
+          title: "Private Microservices Network",
+          nodes: [
+            { label: "Auth Service", sublabel: "Firebase Admin · Redis", group: "service" },
+            { label: "Chat Service", sublabel: "Threads & Messages", group: "service" },
+            { label: "Agent Service", sublabel: "LangGraph · 8 agent files", group: "ai" },
+            { label: "Billing Service", sublabel: "Razorpay Credit Ledger", group: "service" },
+          ],
+        },
+        {
+          title: "AI & Data Infrastructure",
+          nodes: [
+            { label: "LLM Providers", sublabel: "Gemini · Groq · OpenRouter", group: "ai" },
+            { label: "Qdrant + Tavily", sublabel: "PDF RAG · Live Web Search", group: "ai" },
+            { label: "MongoDB & Redis", sublabel: "Persistence · Rate Limits", group: "data" },
+            { label: "AWS S3", sublabel: "PDF / PPTX / Media", group: "infra" },
+          ],
+        },
+      ],
+      architectureNote:
+        "Verified directly from backend/docker-compose.yml, DEPLOY.md, and backend/services/*.",
+      auditNote:
+        "Repository contains 8 agent files in backend/services/agent/agents/ (chat, coding, imageAnalyzer, pdf, pdfRag, ppt, search, vision). Live page title reads 'Seven experts answer' referring to the primary user-facing modes.",
+    },
+  },
+  {
+    slug: "mailflow",
+    index: "04",
+    name: "MailFlow",
+    tagline: "Intelligent email workflows, without repetitive manual work.",
+    subtitle: "Multi-Account AI Email Outreach & Automation SaaS",
+    shortDescription:
+      "A pnpm + Turborepo monorepo SaaS for connecting Gmail and SMTP mailboxes, uploading leads, launching rate-limited outreach campaigns via BullMQ workers, classifying replies with AI, and automating follow-up workflows from a unified inbox.",
+    tier: "featured",
+    categories: ["AI SaaS", "Automation", "Full-Stack"],
+    tech: [
+      "Next.js",
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "MongoDB",
+      "Redis",
+      "Docker",
+    ],
+    year: "2026",
+    githubUrl: "https://github.com/RohitMaurya139/Mailflow",
+    liveUrl: "https://mailflow-web-one.vercel.app/",
+    liveStatus: "live",
+    screenshot: "/images/projects/mailflow.png",
+    accentHue: "sky",
+    metricsNote: "Turborepo monorepo · 10 phases complete · BullMQ workers",
+    caseStudy: {
+      overview:
+        "MailFlow separates its Next.js 15 web/BFF app from a standalone BullMQ worker fleet inside a typed pnpm + Turborepo monorepo so sending schedules, inbound webhooks, AI intent classification, and workflow triggers scale independently.",
+      problemStatement:
+        "Teams running outbound email across multiple Gmail and SMTP accounts need sender rotation, token-bucket rate limiting, reply classification, and automated follow-ups — tasks that time out or lose reliability inside serverless request handlers.",
+      solution:
+        "Built a modular Turborepo architecture with apps/web (Next.js 15, Auth.js v5, Recharts) and apps/worker (BullMQ + Upstash Redis + schedulers) sharing 7 typed internal packages (@mailflow/shared, db, ai, email, queue, workflows, ui).",
+      mainChallenge:
+        "Coordinating distributed sender rotation, encrypted OAuth/SMTP credentials, inbound Gmail reconciliation, and deterministic trigger→condition→action follow-up workflows without duplicate sends.",
+      features: [
+        "Auth.js v5 authentication (Credentials + Google OAuth / Gmail consent) with Org & RBAC",
+        "Encrypted Gmail OAuth & SMTP mailbox connections with sender rotation and test-send",
+        "CSV lead import with deduplication, unsubscribe handling, and merge-tag templates",
+        "BullMQ background worker fleet with token-bucket rate limiting and no_reply_after scheduler",
+        "Unified inbox with inbound Gmail watch/webhook reconciliation and thread replies",
+        "OpenRouter AI layer for reply intent classification and suggested draft replies",
+        "Trigger → Condition → Action workflow DSL engine and visual builder UI",
+        "Analytics dashboard (funnel, intent breakdown, sender health via Recharts) + public /api/v1 with API keys",
+      ],
+      technicalChallenges: [
+        {
+          title: "Decoupled Serverless Web + Long-Running Worker",
+          detail:
+            "Next.js deploys cleanly on Vercel while the worker ships via Docker/Railway/Render exposing /health on HEALTH_PORT, both sharing MongoDB Atlas and Upstash Redis.",
+        },
+        {
+          title: "Shared Validation & Type Safety",
+          detail:
+            "All environment loading, queue job payloads, and API request/response schemas live in packages/shared using Zod, eliminating drift between web BFF and worker jobs.",
+        },
+      ],
+      engineeringDecisions: [
+        {
+          decision: "pnpm workspaces + Turborepo monorepo",
+          rationale:
+            "Clean package boundaries let apps/worker import email, queue, AI, and workflow logic directly without spinning up extra internal HTTP hops.",
+        },
+        {
+          decision: "Vitest unit/integration + Playwright e2e + GitHub Actions CI",
+          rationale:
+            "Every push validates tests, worker typecheck, and web production build automatically; ephemeral mongodb-memory-server powers integration tests.",
+        },
+      ],
+      lessonsLearned: [
+        "Separating outbound queue execution from the web BFF makes retries, rate limits, and deliverability tracking dramatically easier to observe.",
+        "Building an explicit HMAC-signed webhook, audit log, and API-key system early turns a demo into a real SaaS foundation.",
+      ],
+      architectureLayers: [
+        {
+          title: "Monorepo Apps",
+          nodes: [
+            { label: "apps/web", sublabel: "Next.js 15 · Auth.js v5 · BFF & /api/v1", group: "client" },
+            { label: "apps/worker", sublabel: "BullMQ Workers · Schedulers · Pino", group: "service" },
+          ],
+        },
+        {
+          title: "Shared Typed Packages",
+          nodes: [
+            { label: "packages/shared", sublabel: "Zod schemas · env · types", group: "service" },
+            { label: "packages/ai", sublabel: "OpenRouter · Model Router", group: "ai" },
+            { label: "packages/email", sublabel: "Gmail · SMTP · Mailparser", group: "service" },
+            { label: "packages/workflows", sublabel: "Trigger → Condition → Action", group: "service" },
+          ],
+        },
+        {
+          title: "Cloud Persistence & Queue",
+          nodes: [
+            { label: "MongoDB Atlas", sublabel: "Mongoose · Encrypted tokens", group: "data" },
+            { label: "Upstash Redis", sublabel: "BullMQ Queues · Rate Limits", group: "data" },
+          ],
+        },
+      ],
+      architectureNote:
+        "Verified directly from README.md, package.json, and workspace package manifests.",
+    },
+  },
+  {
+    slug: "prepmate",
+    index: "05",
     name: "PrepMate",
     tagline: "Prepare smarter. Practice with AI. Become interview-ready.",
     subtitle: "Voice-Driven AI Interview Preparation & Resume Platform",
     shortDescription:
       "A 6-service AI interview preparation platform offering resume library management, code-enforced ATS scoring, job-description matching, voice-driven mock interviews with an AI avatar, model answers, learning roadmaps, and a built-in AI resume builder.",
-    tier: "featured",
+    tier: "secondary",
     categories: ["Agentic AI", "AI SaaS", "Full-Stack"],
     tech: [
       "React.js",
@@ -366,110 +588,8 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    slug: "mailflow",
-    index: "04",
-    name: "MailFlow",
-    tagline: "Intelligent email workflows, without repetitive manual work.",
-    subtitle: "Multi-Account AI Email Outreach & Automation SaaS",
-    shortDescription:
-      "A pnpm + Turborepo monorepo SaaS for connecting Gmail and SMTP mailboxes, uploading leads, launching rate-limited outreach campaigns via BullMQ workers, classifying replies with AI, and automating follow-up workflows from a unified inbox.",
-    tier: "featured",
-    categories: ["AI SaaS", "Automation", "Full-Stack"],
-    tech: [
-      "Next.js",
-      "React.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "MongoDB",
-      "Redis",
-      "Docker",
-    ],
-    year: "2026",
-    githubUrl: "https://github.com/RohitMaurya139/Mailflow",
-    liveUrl: "https://mailflow-web-one.vercel.app/",
-    liveStatus: "live",
-    screenshot: "/images/projects/mailflow.png",
-    accentHue: "sky",
-    metricsNote: "Turborepo monorepo · 10 phases complete · BullMQ workers",
-    caseStudy: {
-      overview:
-        "MailFlow separates its Next.js 15 web/BFF app from a standalone BullMQ worker fleet inside a typed pnpm + Turborepo monorepo so sending schedules, inbound webhooks, AI intent classification, and workflow triggers scale independently.",
-      problemStatement:
-        "Teams running outbound email across multiple Gmail and SMTP accounts need sender rotation, token-bucket rate limiting, reply classification, and automated follow-ups — tasks that time out or lose reliability inside serverless request handlers.",
-      solution:
-        "Built a modular Turborepo architecture with apps/web (Next.js 15, Auth.js v5, Recharts) and apps/worker (BullMQ + Upstash Redis + schedulers) sharing 7 typed internal packages (@mailflow/shared, db, ai, email, queue, workflows, ui).",
-      mainChallenge:
-        "Coordinating distributed sender rotation, encrypted OAuth/SMTP credentials, inbound Gmail reconciliation, and deterministic trigger→condition→action follow-up workflows without duplicate sends.",
-      features: [
-        "Auth.js v5 authentication (Credentials + Google OAuth / Gmail consent) with Org & RBAC",
-        "Encrypted Gmail OAuth & SMTP mailbox connections with sender rotation and test-send",
-        "CSV lead import with deduplication, unsubscribe handling, and merge-tag templates",
-        "BullMQ background worker fleet with token-bucket rate limiting and no_reply_after scheduler",
-        "Unified inbox with inbound Gmail watch/webhook reconciliation and thread replies",
-        "OpenRouter AI layer for reply intent classification and suggested draft replies",
-        "Trigger → Condition → Action workflow DSL engine and visual builder UI",
-        "Analytics dashboard (funnel, intent breakdown, sender health via Recharts) + public /api/v1 with API keys",
-      ],
-      technicalChallenges: [
-        {
-          title: "Decoupled Serverless Web + Long-Running Worker",
-          detail:
-            "Next.js deploys cleanly on Vercel while the worker ships via Docker/Railway/Render exposing /health on HEALTH_PORT, both sharing MongoDB Atlas and Upstash Redis.",
-        },
-        {
-          title: "Shared Validation & Type Safety",
-          detail:
-            "All environment loading, queue job payloads, and API request/response schemas live in packages/shared using Zod, eliminating drift between web BFF and worker jobs.",
-        },
-      ],
-      engineeringDecisions: [
-        {
-          decision: "pnpm workspaces + Turborepo monorepo",
-          rationale:
-            "Clean package boundaries let apps/worker import email, queue, AI, and workflow logic directly without spinning up extra internal HTTP hops.",
-        },
-        {
-          decision: "Vitest unit/integration + Playwright e2e + GitHub Actions CI",
-          rationale:
-            "Every push validates tests, worker typecheck, and web production build automatically; ephemeral mongodb-memory-server powers integration tests.",
-        },
-      ],
-      lessonsLearned: [
-        "Separating outbound queue execution from the web BFF makes retries, rate limits, and deliverability tracking dramatically easier to observe.",
-        "Building an explicit HMAC-signed webhook, audit log, and API-key system early turns a demo into a real SaaS foundation.",
-      ],
-      architectureLayers: [
-        {
-          title: "Monorepo Apps",
-          nodes: [
-            { label: "apps/web", sublabel: "Next.js 15 · Auth.js v5 · BFF & /api/v1", group: "client" },
-            { label: "apps/worker", sublabel: "BullMQ Workers · Schedulers · Pino", group: "service" },
-          ],
-        },
-        {
-          title: "Shared Typed Packages",
-          nodes: [
-            { label: "packages/shared", sublabel: "Zod schemas · env · types", group: "service" },
-            { label: "packages/ai", sublabel: "OpenRouter · Model Router", group: "ai" },
-            { label: "packages/email", sublabel: "Gmail · SMTP · Mailparser", group: "service" },
-            { label: "packages/workflows", sublabel: "Trigger → Condition → Action", group: "service" },
-          ],
-        },
-        {
-          title: "Cloud Persistence & Queue",
-          nodes: [
-            { label: "MongoDB Atlas", sublabel: "Mongoose · Encrypted tokens", group: "data" },
-            { label: "Upstash Redis", sublabel: "BullMQ Queues · Rate Limits", group: "data" },
-          ],
-        },
-      ],
-      architectureNote:
-        "Verified directly from README.md, package.json, and workspace package manifests.",
-    },
-  },
-  {
     slug: "keyframe",
-    index: "05",
+    index: "06",
     name: "KEYFRAME",
     tagline: "Transform creative ideas into intelligent video workflows.",
     subtitle: "Multi-Modal AI Video Studio",
@@ -545,7 +665,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "helpdesk-ai",
-    index: "06",
+    index: "07",
     name: "HelpDesk AI",
     tagline: "Build intelligent customer support experiences.",
     subtitle: "Embeddable AI Support Chatbot Platform",
@@ -602,7 +722,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "enterprise-iq",
-    index: "07",
+    index: "08",
     name: "Enterprise IQ",
     tagline: "Enterprise knowledge, accessible through intelligent conversations.",
     subtitle: "Internal RAG Knowledge Assistant",
@@ -662,7 +782,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "resume-analyzer",
-    index: "08",
+    index: "09",
     name: "Resume Analyzer",
     tagline: "Understand your resume. Identify gaps. Improve your career profile.",
     subtitle: "AI Resume Evaluation & Scoring Tool",
@@ -716,7 +836,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "buddy-ai",
-    index: "09",
+    index: "10",
     name: "Buddy AI",
     tagline: "An intelligent conversational companion.",
     subtitle: "LangGraph Web-Search Conversational Agent",

@@ -287,7 +287,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               href="/projects"
               className="font-mono text-xs text-[var(--accent)] hover:underline"
             >
-              View all 9 →
+              View all 10 →
             </Link>
           </div>
           <div className="mt-6 grid gap-6 md:grid-cols-3">

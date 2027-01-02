@@ -96,7 +96,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
  * so visitors can click any technology to see projects using it.
  */
 export const SKILL_TO_PROJECTS: Record<string, string[]> = {
-  Python: ["smarthire", "keyframe"],
+  Python: ["nova-ai", "smarthire", "keyframe"],
   JavaScript: [
     "cortex-ai",
     "prepmate",
@@ -105,10 +105,11 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "enterprise-iq",
     "buddy-ai",
   ],
-  TypeScript: ["smarthire", "mailflow", "helpdesk-ai"],
+  TypeScript: ["nova-ai", "smarthire", "mailflow", "helpdesk-ai"],
   HTML5: ["cortex-ai", "prepmate", "keyframe", "resume-analyzer", "helpdesk-ai"],
   CSS3: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai"],
   LLMs: [
+    "nova-ai",
     "cortex-ai",
     "smarthire",
     "prepmate",
@@ -120,10 +121,10 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "buddy-ai",
   ],
   LangChain: ["cortex-ai", "enterprise-iq", "buddy-ai"],
-  LangGraph: ["cortex-ai", "smarthire", "prepmate", "keyframe", "buddy-ai"],
-  "Multi-Agent Systems": ["cortex-ai", "smarthire", "prepmate"],
-  RAG: ["cortex-ai", "enterprise-iq", "helpdesk-ai"],
-  "LLM Orchestration": ["cortex-ai", "smarthire", "prepmate", "mailflow"],
+  LangGraph: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "keyframe", "buddy-ai"],
+  "Multi-Agent Systems": ["nova-ai", "cortex-ai", "smarthire", "prepmate"],
+  RAG: ["nova-ai", "cortex-ai", "enterprise-iq", "helpdesk-ai"],
+  "LLM Orchestration": ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow"],
   "Prompt Engineering": [
     "cortex-ai",
     "smarthire",
@@ -133,10 +134,11 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "helpdesk-ai",
     "buddy-ai",
   ],
-  Embeddings: ["cortex-ai", "smarthire", "enterprise-iq"],
-  "Vector Databases": ["cortex-ai", "enterprise-iq"],
+  Embeddings: ["nova-ai", "cortex-ai", "smarthire", "enterprise-iq"],
+  "Vector Databases": ["nova-ai", "cortex-ai", "enterprise-iq"],
   "LLM Evaluation": ["prepmate", "smarthire", "resume-analyzer"],
   "React.js": [
+    "nova-ai",
     "cortex-ai",
     "smarthire",
     "prepmate",
@@ -147,9 +149,10 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "enterprise-iq",
     "buddy-ai",
   ],
-  "Next.js": ["smarthire", "mailflow", "helpdesk-ai"],
+  "Next.js": ["nova-ai", "smarthire", "mailflow", "helpdesk-ai"],
   "Redux Toolkit": ["cortex-ai", "prepmate"],
   "Tailwind CSS": [
+    "nova-ai",
     "cortex-ai",
     "smarthire",
     "prepmate",
@@ -160,7 +163,7 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "enterprise-iq",
     "buddy-ai",
   ],
-  FastAPI: ["smarthire"],
+  FastAPI: ["nova-ai", "smarthire"],
   "Node.js": [
     "cortex-ai",
     "prepmate",
@@ -179,6 +182,7 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "buddy-ai",
   ],
   "REST APIs": [
+    "nova-ai",
     "cortex-ai",
     "smarthire",
     "prepmate",
@@ -189,12 +193,13 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "enterprise-iq",
     "buddy-ai",
   ],
-  PostgreSQL: ["smarthire"],
+  PostgreSQL: ["nova-ai", "smarthire"],
   MongoDB: ["cortex-ai", "prepmate", "mailflow", "helpdesk-ai"],
   Redis: ["cortex-ai", "prepmate", "mailflow"],
-  AWS: ["cortex-ai", "smarthire", "prepmate"],
-  Docker: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"],
+  AWS: ["nova-ai", "cortex-ai", "smarthire", "prepmate"],
+  Docker: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"],
   Git: [
+    "nova-ai",
     "cortex-ai",
     "smarthire",
     "prepmate",
@@ -206,6 +211,7 @@ export const SKILL_TO_PROJECTS: Record<string, string[]> = {
     "buddy-ai",
   ],
   GitHub: [
+    "nova-ai",
     "cortex-ai",
     "smarthire",
     "prepmate",

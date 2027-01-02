@@ -78,7 +78,7 @@ export function AboutSection() {
                 href="/projects"
                 className="nb-btn inline-flex items-center gap-1.5 bg-[var(--surface)] px-5 py-2.5 text-[13.5px] font-bold text-[var(--text-primary)]"
               >
-                <span>Browse All 9 Projects</span>
+                <span>Browse All 10 Projects</span>
                 <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
               </Link>
             </div>

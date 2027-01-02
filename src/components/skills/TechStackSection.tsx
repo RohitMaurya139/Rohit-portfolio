@@ -68,8 +68,8 @@ const GROUPS: { id: string; title: string; accent: string; items: TechItem[] }[]
     accent: "bg-[var(--accent-lime)] text-[#171717]",
     items: [
       { name: "JavaScript", category: "Languages", description: "Core language across Node.js backends, React UIs, and scripts.", projects: ["cortex-ai", "prepmate", "keyframe", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiJavascript },
-      { name: "TypeScript", category: "Languages", description: "Strict type safety across Next.js apps and Turborepo packages.", projects: ["smarthire", "mailflow", "helpdesk-ai"], Icon: SiTypescript },
-      { name: "Python", category: "Languages", description: "FastAPI services, Pydantic v2, and AI agent orchestration.", projects: ["smarthire", "keyframe"], Icon: SiPython },
+      { name: "TypeScript", category: "Languages", description: "Strict type safety across Next.js apps and Turborepo packages.", projects: ["nova-ai", "smarthire", "mailflow", "helpdesk-ai"], Icon: SiTypescript },
+      { name: "Python", category: "Languages", description: "FastAPI services, Pydantic v2, and AI agent orchestration.", projects: ["nova-ai", "smarthire", "keyframe"], Icon: SiPython },
       { name: "Java", category: "Languages", description: "Academic computer science & problem-solving fundamentals.", projects: [], Icon: SiOpenjdk },
       { name: "C", category: "Languages", description: "Core systems coursework from B.Tech CSE.", projects: [], Icon: SiC },
       { name: "C++", category: "Languages", description: "Data structures, algorithms, and GATE CS preparation.", projects: [], Icon: SiCplusplus },
@@ -82,10 +82,10 @@ const GROUPS: { id: string; title: string; accent: string; items: TechItem[] }[]
     items: [
       { name: "HTML5", category: "Frontend", description: "Semantic markup and HyperFrames video composition.", projects: ["cortex-ai", "prepmate", "keyframe", "helpdesk-ai"], Icon: SiHtml5 },
       { name: "CSS3", category: "Frontend", description: "Design tokens, responsive layouts, and theme architecture.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiCss },
-      { name: "React.js", category: "Frontend", description: "Interactive interfaces, streaming chat UIs, and dashboards.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiReact },
-      { name: "Next.js", category: "Frontend", description: "App Router, route handlers, SSR/SSG, and SEO.", projects: ["smarthire", "mailflow", "helpdesk-ai"], Icon: SiNextdotjs },
+      { name: "React.js", category: "Frontend", description: "Interactive interfaces, streaming chat UIs, and dashboards.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiReact },
+      { name: "Next.js", category: "Frontend", description: "App Router, route handlers, SSR/SSG, and SEO.", projects: ["nova-ai", "smarthire", "mailflow", "helpdesk-ai"], Icon: SiNextdotjs },
       { name: "Redux Toolkit", category: "Frontend", description: "Client state management for multi-mode AI workspaces.", projects: ["cortex-ai", "prepmate"], Icon: SiRedux },
-      { name: "Tailwind CSS", category: "Frontend", description: "Utility-first design systems and theme variables.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiTailwindcss },
+      { name: "Tailwind CSS", category: "Frontend", description: "Utility-first design systems and theme variables.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiTailwindcss },
       { name: "Material UI", category: "Frontend", description: "Component library explored for data-dense interfaces.", projects: [], Icon: SiMui },
     ],
   },
@@ -96,8 +96,8 @@ const GROUPS: { id: string; title: string; accent: string; items: TechItem[] }[]
     items: [
       { name: "Node.js", category: "Backend", description: "Microservices, API gateways, SSE streaming, and BullMQ workers.", projects: ["cortex-ai", "prepmate", "mailflow", "keyframe", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiNodedotjs },
       { name: "Express.js", category: "Backend", description: "REST APIs, auth middleware, rate limiting, and proxies.", projects: ["cortex-ai", "prepmate", "keyframe", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: SiExpress },
-      { name: "FastAPI", category: "Backend", description: "Typed Python REST APIs with SQLAlchemy and Alembic.", projects: ["smarthire"], Icon: SiFastapi },
-      { name: "REST APIs", category: "Backend", description: "Versioned contracts, webhooks, auth, and error handling.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: Code2 },
+      { name: "FastAPI", category: "Backend", description: "Typed Python REST APIs with SQLAlchemy and Alembic.", projects: ["nova-ai", "smarthire"], Icon: SiFastapi },
+      { name: "REST APIs", category: "Backend", description: "Versioned contracts, webhooks, auth, and error handling.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "helpdesk-ai", "enterprise-iq", "resume-analyzer", "buddy-ai"], Icon: Code2 },
       { name: "GraphQL", category: "Backend", description: "Explored for typed flexible API schemas.", projects: [], Icon: SiGraphql },
     ],
   },
@@ -107,7 +107,7 @@ const GROUPS: { id: string; title: string; accent: string; items: TechItem[] }[]
     accent: "bg-[var(--accent-lime)] text-[#171717]",
     items: [
       { name: "MongoDB", category: "Databases", description: "Document store for threads, campaigns, and SaaS records.", projects: ["cortex-ai", "prepmate", "mailflow", "helpdesk-ai"], Icon: SiMongodb },
-      { name: "PostgreSQL", category: "Databases", description: "Multi-tenant relational schemas via SQLAlchemy & Alembic.", projects: ["smarthire"], Icon: SiPostgresql },
+      { name: "PostgreSQL", category: "Databases", description: "Multi-tenant relational schemas via SQLAlchemy & Alembic.", projects: ["nova-ai", "smarthire"], Icon: SiPostgresql },
       { name: "MySQL", category: "Databases", description: "Relational SQL querying and schema modeling.", projects: [], Icon: SiMysql },
       { name: "Redis", category: "Databases", description: "Session stores, rate limits, and BullMQ job queues.", projects: ["cortex-ai", "prepmate", "mailflow"], Icon: SiRedis },
     ],
@@ -117,16 +117,16 @@ const GROUPS: { id: string; title: string; accent: string; items: TechItem[] }[]
     title: "AI & Agent Engineering",
     accent: "bg-[var(--accent-blue)] text-white",
     items: [
-      { name: "LLMs", category: "AI & Agents", description: "Multi-provider Gemini, Groq, OpenRouter, and NVIDIA integration.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "resume-analyzer", "helpdesk-ai", "enterprise-iq", "buddy-ai"], Icon: Bot },
+      { name: "LLMs", category: "AI & Agents", description: "Multi-provider Gemini, Groq, OpenRouter, and NVIDIA integration.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe", "resume-analyzer", "helpdesk-ai", "enterprise-iq", "buddy-ai"], Icon: Bot },
       { name: "LangChain", category: "AI & Agents", description: "Document loaders, chunking, embeddings, and tool chains.", projects: ["cortex-ai", "enterprise-iq", "buddy-ai"], Icon: SiLangchain },
-      { name: "LangGraph", category: "AI & Agents", description: "Stateful agent routing, ToolNode, and checkpoint memory.", projects: ["cortex-ai", "smarthire", "prepmate", "keyframe", "buddy-ai"], Icon: SiLanggraph },
-      { name: "RAG", category: "AI & Agents", description: "PDF ingestion, semantic retrieval, and grounded answers.", projects: ["cortex-ai", "enterprise-iq", "helpdesk-ai"], Icon: Layers },
+      { name: "LangGraph", category: "AI & Agents", description: "Stateful agent routing, ToolNode, and checkpoint memory.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "keyframe", "buddy-ai"], Icon: SiLanggraph },
+      { name: "RAG", category: "AI & Agents", description: "PDF ingestion, semantic retrieval, and grounded answers.", projects: ["nova-ai", "cortex-ai", "enterprise-iq", "helpdesk-ai"], Icon: Layers },
       { name: "MCP", category: "AI & Agents", description: "Model Context Protocol standards for external tool servers.", projects: [], Icon: Terminal },
-      { name: "Multi-Agent Systems", category: "AI & Agents", description: "Specialized agent delegation across routing graphs.", projects: ["cortex-ai", "smarthire", "prepmate"], Icon: Network },
-      { name: "Prompt Engineering", category: "AI & Agents", description: "Strict JSON schemas and anchored evaluation prompts.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "resume-analyzer", "helpdesk-ai"], Icon: Sparkles },
-      { name: "Embeddings", category: "AI & Agents", description: "Semantic vector representations via Gemini and OpenAI.", projects: ["cortex-ai", "smarthire", "enterprise-iq"], Icon: Boxes },
-      { name: "Vector Databases", category: "AI & Agents", description: "Qdrant and Pinecone for similarity search.", projects: ["cortex-ai", "enterprise-iq"], Icon: Database },
-      { name: "AI API Integration", category: "AI & Agents", description: "Streaming SSE, retries, fallbacks, and token limits.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "helpdesk-ai", "resume-analyzer"], Icon: Wrench },
+      { name: "Multi-Agent Systems", category: "AI & Agents", description: "Specialized agent delegation across routing graphs.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate"], Icon: Network },
+      { name: "Prompt Engineering", category: "AI & Agents", description: "Strict JSON schemas and anchored evaluation prompts.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "resume-analyzer", "helpdesk-ai"], Icon: Sparkles },
+      { name: "Embeddings", category: "AI & Agents", description: "Semantic vector representations via Gemini and OpenAI.", projects: ["nova-ai", "cortex-ai", "smarthire", "enterprise-iq"], Icon: Boxes },
+      { name: "Vector Databases", category: "AI & Agents", description: "Qdrant, pgvector, and Pinecone for similarity search.", projects: ["nova-ai", "cortex-ai", "enterprise-iq"], Icon: Database },
+      { name: "AI API Integration", category: "AI & Agents", description: "Streaming SSE, retries, fallbacks, and token limits.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "helpdesk-ai", "resume-analyzer"], Icon: Wrench },
     ],
   },
   {
@@ -134,10 +134,10 @@ const GROUPS: { id: string; title: string; accent: string; items: TechItem[] }[]
     title: "Tools & Cloud",
     accent: "bg-[var(--accent-coral)] text-[#171717]",
     items: [
-      { name: "Git", category: "Tools & Cloud", description: "Branching, code reviews, and release workflows.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiGit },
-      { name: "GitHub", category: "Tools & Cloud", description: "Repositories, Actions CI, and issue tracking.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiGithub },
-      { name: "Docker", category: "Tools & Cloud", description: "Multi-service Compose stacks and reproducible builds.", projects: ["cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiDocker },
-      { name: "AWS", category: "Tools & Cloud", description: "EC2, S3 presigned storage, and CloudFront deployments.", projects: ["cortex-ai", "smarthire", "prepmate"], Icon: Cloud },
+      { name: "Git", category: "Tools & Cloud", description: "Branching, code reviews, and release workflows.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiGit },
+      { name: "GitHub", category: "Tools & Cloud", description: "Repositories, Actions CI, and issue tracking.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiGithub },
+      { name: "Docker", category: "Tools & Cloud", description: "Multi-service Compose stacks and reproducible builds.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate", "mailflow", "keyframe"], Icon: SiDocker },
+      { name: "AWS", category: "Tools & Cloud", description: "EC2, S3 presigned storage, and CloudFront deployments.", projects: ["nova-ai", "cortex-ai", "smarthire", "prepmate"], Icon: Cloud },
       { name: "Qdrant", category: "Tools & Cloud", description: "Vector search backend for CortexAI PDF RAG.", projects: ["cortex-ai"], Icon: SiQdrant },
       { name: "Postman", category: "Tools & Cloud", description: "REST API verification and debugging.", projects: [], Icon: SiPostman },
       { name: "Firebase", category: "Tools & Cloud", description: "Google authentication and user sessions.", projects: ["cortex-ai", "prepmate"], Icon: SiFirebase },
@@ -261,7 +261,7 @@ export function TechStackSection() {
                   </ul>
                 ) : (
                   <p className="mt-2 text-[13px] leading-relaxed text-[var(--text-secondary)]">
-                    Used across coursework, backend debugging, or exploration outside the nine catalogued public portfolio repositories.
+                    Used across coursework, backend debugging, or exploration outside the ten catalogued public portfolio repositories.
                   </p>
                 )}
               </div>

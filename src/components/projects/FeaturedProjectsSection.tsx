@@ -60,9 +60,9 @@ function ActionButtons({ project, compact = false }: { project: Project; compact
 export function FeaturedProjectsSection() {
   const [activeFilter, setActiveFilter] = useState<"All" | ProjectCategory>("All");
 
-  const cortex = getProjectBySlug("cortex-ai")!;
+  const nova = getProjectBySlug("nova-ai")!;
   const smarthire = getProjectBySlug("smarthire")!;
-  const prepmate = getProjectBySlug("prepmate")!;
+  const cortex = getProjectBySlug("cortex-ai")!;
   const mailflow = getProjectBySlug("mailflow")!;
 
   const filtered = useMemo(() => {
@@ -81,7 +81,7 @@ export function FeaturedProjectsSection() {
           index="01"
           label="Selected Projects"
           title="Built like real products."
-          description="Four flagship systems showcased below. View the full gallery to explore all nine builds."
+          description="Four flagship systems showcased below. View the full gallery to explore all ten builds."
           accent="lime"
         />
 
@@ -115,14 +115,14 @@ export function FeaturedProjectsSection() {
 
         {activeFilter === "All" ? (
           <div className="mt-14 space-y-20">
-            {/* 01 — ASYMMETRIC SPLIT (matches SmartHire): CortexAI */}
+            {/* 01 — ASYMMETRIC SPLIT: NOVA AI */}
             <Reveal>
               <article className="group grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
                 <div className="lg:col-span-7">
-                  <Link href={`/projects/${cortex.slug}`} className="block">
+                  <Link href={`/projects/${nova.slug}`} className="block">
                     <ProjectMedia
-                      project={cortex}
-                      aspectClass="aspect-[16/9]"
+                      project={nova}
+                      aspectClass="aspect-[2.25/1]"
                       priority
                     />
                   </Link>
@@ -133,19 +133,19 @@ export function FeaturedProjectsSection() {
                     01 · Flagship / Agentic AI
                   </span>
                   <h3 className="font-heading mt-3 text-3xl font-bold tracking-[-0.03em] text-[var(--text-primary)] uppercase sm:text-4xl">
-                    {cortex.name}
+                    {nova.name}
                   </h3>
                   <p className="mt-1 text-[15px] font-medium text-[var(--text-secondary)]">
-                    {cortex.subtitle}
+                    {nova.subtitle}
                   </p>
                   <p className="mt-4 text-[15px] leading-[1.68] text-[var(--text-secondary)]">
-                    {cortex.shortDescription}
+                    {nova.shortDescription}
                   </p>
                   <p className="mt-4 font-mono text-[11.5px] font-medium text-[var(--text-primary)]">
-                    {cortex.tech.slice(0, 6).join(" · ")}
+                    {nova.tech.slice(0, 6).join(" · ")}
                   </p>
                   <div className="mt-6">
-                    <ActionButtons project={cortex} />
+                    <ActionButtons project={nova} />
                   </div>
                 </div>
               </article>
@@ -186,16 +186,16 @@ export function FeaturedProjectsSection() {
               </article>
             </Reveal>
 
-            {/* 03 & 04 — TWO-COLUMN SHOWCASE: PrepMate & MailFlow */}
+            {/* 03 & 04 — TWO-COLUMN SHOWCASE: CortexAI & MailFlow */}
             <div className="grid gap-12 border-t-2 border-[var(--border)] pt-16 md:grid-cols-2 lg:gap-10">
-              {[prepmate, mailflow].map((project, idx) => (
+              {[cortex, mailflow].map((project, idx) => (
                 <Reveal key={project.slug} delay={idx * 0.06}>
                   <article className="group flex h-full flex-col justify-between">
                     <div>
                       <Link href={`/projects/${project.slug}`} className="block">
                         <ProjectMedia
                           project={project}
-                          aspectClass="aspect-[2.25/1]"
+                          aspectClass="aspect-[2.15/1]"
                         />
                       </Link>
                       <div className="mt-5 flex items-center gap-2.5">
@@ -233,7 +233,7 @@ export function FeaturedProjectsSection() {
             {/* Clean CTA button to full /projects page */}
             <div className="flex flex-col items-start justify-between gap-6 border-t-2 border-[var(--border)] pt-12 sm:flex-row sm:items-center">
               <p className="font-mono text-[12px] font-semibold text-[var(--text-secondary)]">
-                Explore Keyframe, Resume Analyzer, HelpDesk AI, Enterprise IQ, and Buddy AI.
+                Explore PrepMate, Keyframe, Resume Analyzer, HelpDesk AI, Enterprise IQ, and Buddy AI.
               </p>
               <Link
                 href="/projects"

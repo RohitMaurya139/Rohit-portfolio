@@ -66,7 +66,7 @@ export function buildPortfolioKnowledgeBase(): string {
     skillsBlock,
     "\n=== AI ENGINEERING JOURNEY ===",
     journeyBlock,
-    "\n=== ALL NINE PROJECTS ===",
+    "\n=== ALL TEN PROJECTS ===",
     projectsBlock,
   ].join("\n");
 }

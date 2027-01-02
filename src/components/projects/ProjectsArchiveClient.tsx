@@ -111,7 +111,7 @@ export function ProjectsArchiveClient() {
       {filtered.length === 0 ? (
         <div className="mt-10 border-2 border-dashed border-[var(--border)] p-12 text-center">
           <p className="text-sm text-[var(--text-secondary)]">
-            No projects match that exact combination. Clear a filter to view all nine systems.
+            No projects match that exact combination. Clear a filter to view all ten systems.
           </p>
         </div>
       ) : (

@@ -23,7 +23,7 @@ const SUGGESTED_QUESTIONS = [
 function getFallbackAnswer(query: string): string {
   const q = query.toLowerCase();
   if (q.includes("langgraph")) {
-    return "Rohit uses LangGraph across 5 verified projects: CortexAI (8-agent dynamic router), SmartHire (recruitment triage with human-in-the-loop review), PrepMate (interview & roadmap pipelines), Keyframe (video orchestration), and Buddy AI (StateGraph + ToolNode + MemorySaver).";
+    return "Rohit uses LangGraph across 6 verified projects: NOVA AI (all-in-one zero-cost workspace with pgvector & free-tier model rotation), CortexAI (8-agent dynamic router), SmartHire (recruitment triage with human-in-the-loop review), PrepMate (interview & roadmap pipelines), Keyframe (video orchestration), and Buddy AI (StateGraph + ToolNode + MemorySaver).";
   }
   if (q.includes("full-stack") || q.includes("full stack") || q.includes("experience")) {
     return "Yes. Rohit worked as Full Stack Developer at Writecream (Mar 2026 – Nov 2026), Backend Developer at Bulkdoor (Sep 2025 – Feb 2026), and MERN Stack Intern at SkillFied Mentor (Feb 2025 – Aug 2025). Core stack: React, Next.js, Node.js, Express, FastAPI, MongoDB, PostgreSQL, Redis, Docker, and AWS.";
@@ -32,9 +32,9 @@ function getFallbackAnswer(query: string): string {
     return `You can email Rohit at ${PROFILE.email}, message him on LinkedIn (${PROFILE.linkedinUrl}), or explore his code on GitHub (${PROFILE.githubUrl}).`;
   }
   if (q.includes("project") || q.includes("ai")) {
-    return "Rohit has built 9 verified projects:\n• CortexAI — Multi-agent AI workspace (microservices + LangGraph + Qdrant + AWS)\n• SmartHire — Multi-tenant AI ATS (Next.js 15 + FastAPI + PostgreSQL)\n• PrepMate — AI interview prep & voice mock interviews\n• MailFlow — Multi-account AI email automation SaaS\n• Keyframe — Multimodal AI video studio\n• Resume Analyzer, HelpDesk AI, Enterprise IQ (Pinecone RAG), and Buddy AI.";
+    return "Rohit has built 10 verified projects:\n• NOVA AI — All-in-one AI workspace (60+ AI tools + pgvector RAG + free-tier model rotation at ₹0 cost)\n• SmartHire — Multi-tenant AI ATS (Next.js 15 + FastAPI + PostgreSQL)\n• CortexAI — Multi-agent AI workspace (microservices + LangGraph + Qdrant + AWS)\n• MailFlow — Multi-account AI email automation SaaS\n• PrepMate — AI interview prep & voice mock interviews\n• Keyframe — Multimodal AI video studio\n• HelpDesk AI, Enterprise IQ (Pinecone RAG), Resume Analyzer, and Buddy AI.";
   }
-  return `I'm Rohit's AI Assistant. Ask me about his 9 projects, LangGraph work, Writecream experience, education (GGSIPU 9.04/10, GATE CS 2024 & 2025), or how to reach him at ${PROFILE.email}.`;
+  return `I'm Rohit's AI Assistant. Ask me about his 10 projects, LangGraph work, Writecream experience, education (GGSIPU 9.04/10, GATE CS 2024 & 2025), or how to reach him at ${PROFILE.email}.`;
 }
 
 export function AIAssistantWidget() {

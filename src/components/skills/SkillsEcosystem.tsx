@@ -158,7 +158,7 @@ export function SkillsEcosystem() {
                   </ul>
                 ) : (
                   <p className="mt-3 text-xs leading-relaxed text-[var(--text-secondary)]">
-                    Applied across daily engineering workflows, professional work, or active exploration outside the nine public showcase repositories.
+                    Applied across daily engineering workflows, professional work, or active exploration outside the ten public showcase repositories.
                   </p>
                 )}
               </div>

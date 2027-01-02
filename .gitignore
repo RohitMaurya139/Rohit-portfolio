@@ -25,3 +25,8 @@ next-env.d.ts
 /playwright-report/
 /test-results/
 /resourse
+agent-deployment.md
+AGENTS.md
+memory/
+prompt.md
+

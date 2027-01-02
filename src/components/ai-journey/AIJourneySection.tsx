@@ -14,7 +14,7 @@ const FLOW_LAYERS = [
       {
         title: "Large Language Models",
         note: "Gemini, Groq, OpenRouter & NVIDIA integration.",
-        project: { name: "All 9 AI Builds", href: "/projects" },
+        project: { name: "All 10 AI Builds", href: "/projects" },
       },
       {
         title: "Prompt Engineering",
